@@ -1,0 +1,22 @@
+[
+  {
+    "id": "sd3-image-generator",
+    "version": "1.0.0",
+    "main": "./index.js",
+    "configSchema": {
+      "type": "object",
+      "properties": {
+        "apiKey": {
+          "type": "string",
+          "description": "NVIDIA API 的密钥"
+        },
+        "apiUrl": {
+          "type": "string",
+          "description": "NVIDIA Stable Diffusion 3 Medium API 的调用地址",
+          "default": "https://ai.api.nvidia.com/v1/genai/stabilityai/stable-diffusion-3-medium"
+        }
+      },
+      "required": ["apiKey"]
+    }
+  }
+]
